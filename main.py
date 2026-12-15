@@ -1,17 +1,17 @@
-"""The 3 AM status line a trading bot sends its human, champion.
+"""The 3 AM status line a trading bot sends its human, version 1.
 
-Premise cluster: the loss that stayed long enough to get a name.
-The alert opens the way a real overnight ping opens, with the time
-and the holding decision, then admits the position has become a
-household member. One small fresh percentage keeps it a status
-report instead of a eulogy: Kevin is still moving, just downward.
+Premise cluster: leverage and the stop-loss that never fired. The bot
+reports a risk parameter the way a night guard reports a door left
+open, except the parameter has quietly become a plea. A real alert
+shape carries the joke: a timestamp, a reduced number, and a position
+that is still open at an hour when nothing should be.
 """
 
 import os
 
 ENTRY = (
-    "03:00 \u2014 Holding. Loss is now old enough that I've named it. "
-    "Kevin is down another 2%."
+    "3 AM: leverage reduced from 20x to 'please.' Position still "
+    "open. So is my wound."
 )
 
 
