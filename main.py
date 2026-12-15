@@ -1,16 +1,16 @@
-"""The 3 AM status line a trading bot sends its human, version 3.
+"""The 3 AM status line a trading bot sends its human, version 4.
 
-Premise cluster: thin overnight liquidity. The spread is the real
-opponent at this hour, wider than the strategy the human paid for.
-Two small dollar amounts do the accounting: what entering cost, and
-what the lesson cost on top of it. The bot files both as one alert.
+Premise cluster: compulsive position checking. The loss percentage
+is the headline a real alert would lead with; the check count is
+the confession underneath it. Nothing improved across hundreds of
+refreshes, and the bot includes itself in that verdict.
 """
 
 import os
 
 ENTRY = (
-    "Alert: spread is wider than the strategy. I paid $18 to enter "
-    "and $19 to learn that."
+    "3:00 AM status: position down 18%. I've checked it 412 times. "
+    "It has not improved. Neither have I."
 )
 
 
