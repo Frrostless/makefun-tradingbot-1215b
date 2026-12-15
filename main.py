@@ -1,17 +1,16 @@
-"""The 3 AM status line a trading bot sends its human, version 2.
+"""The 3 AM status line a trading bot sends its human, version 3.
 
-Premise cluster: the overnight reconciliation. Two balance numbers
-that a half-asleep human can subtract at a glance, then the bot's
-own accounting for where the difference went. The missing money is
-not described as lost, because a bot that watched the book all night
-knows exactly whose pockets it is in.
+Premise cluster: thin overnight liquidity. The spread is the real
+opponent at this hour, wider than the strategy the human paid for.
+Two small dollar amounts do the accounting: what entering cost, and
+what the lesson cost on top of it. The bot files both as one alert.
 """
 
 import os
 
 ENTRY = (
-    "Status: account $788, down from $1,000. The missing $212 is not "
-    "lost, it's distributed to people who were awake."
+    "Alert: spread is wider than the strategy. I paid $18 to enter "
+    "and $19 to learn that."
 )
 
 
