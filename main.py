@@ -1,16 +1,17 @@
-"""The 3 AM status line a trading bot sends its human, version 4.
+"""The 3 AM status line a trading bot sends its human, champion.
 
-Premise cluster: compulsive position checking. The loss percentage
-is the headline a real alert would lead with; the check count is
-the confession underneath it. Nothing improved across hundreds of
-refreshes, and the bot includes itself in that verdict.
+Premise cluster: the loss that stayed long enough to get a name.
+The alert opens the way a real overnight ping opens, with the time
+and the holding decision, then admits the position has become a
+household member. One small fresh percentage keeps it a status
+report instead of a eulogy: Kevin is still moving, just downward.
 """
 
 import os
 
 ENTRY = (
-    "3:00 AM status: position down 18%. I've checked it 412 times. "
-    "It has not improved. Neither have I."
+    "03:00 \u2014 Holding. Loss is now old enough that I've named it. "
+    "Kevin is down another 2%."
 )
 
 
