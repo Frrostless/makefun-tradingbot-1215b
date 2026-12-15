@@ -1,17 +1,17 @@
-"""The 3 AM status line a trading bot sends its human, version 1.
+"""The 3 AM status line a trading bot sends its human, version 2.
 
-Premise cluster: leverage and the stop-loss that never fired. The bot
-reports a risk parameter the way a night guard reports a door left
-open, except the parameter has quietly become a plea. A real alert
-shape carries the joke: a timestamp, a reduced number, and a position
-that is still open at an hour when nothing should be.
+Premise cluster: the overnight reconciliation. Two balance numbers
+that a half-asleep human can subtract at a glance, then the bot's
+own accounting for where the difference went. The missing money is
+not described as lost, because a bot that watched the book all night
+knows exactly whose pockets it is in.
 """
 
 import os
 
 ENTRY = (
-    "3 AM: leverage reduced from 20x to 'please.' Position still "
-    "open. So is my wound."
+    "Status: account $788, down from $1,000. The missing $212 is not "
+    "lost, it's distributed to people who were awake."
 )
 
 
